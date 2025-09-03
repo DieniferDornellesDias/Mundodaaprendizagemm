@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistemas Lineares</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Glitch&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: url('imagens do portfolio/draaa.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      line-height: 1.6;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0,0,0,0.7);
+      z-index: -1;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 20px;
+      font-family: 'Rubik Glitch', cursive;
+      text-shadow: 2px 2px 8px #ff66cc, 0 0 15px #ff00ff;
+    }
+
+    h1 { font-size: 3em; color: #ff66cc; }
+    h2 {
+      font-family: 'Rubik Glitch', cursive;
+      font-size: 1.8em;
+      color: #ff99cc;
+      margin-bottom: 10px;
+      text-shadow: 1px 1px 5px #ff00ff;
+    }
+
+    .pink { color: #ff69b4; font-weight: bold; }
+
+    .div-intro, .div-explicacao, .div-metodo, .div-dica {
+      background: rgba(30,0,30,0.7);
+      border: 2px solid #ff66cc;
+      border-radius: 15px;
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 900px;
+      box-shadow: 0 0 20px #ff00ff;
+      animation: fadeIn 1s ease-in;
+    }
+
+    pre {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 15px;
+      border-left: 5px solid #ff69b4;
+      overflow-x: auto;
+      font-family: 'Courier New', Courier, monospace;
+    }
+
+    ol li, ul li { margin: 10px 0; }
+
+    .resultado {
+      background: #ff69b4;
+      color: #fff;
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 8px;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .div-botao { text-align: center; margin: 30px; }
+    .div-botao button {
+      background: #ff66cc;
+      color: #fff;
+      font-size: 1.2em;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #ff00ff;
+    }
+    .div-botao button:hover {
+      background: #ff00ff;
+      box-shadow: 0 0 25px #ff66cc;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    a { text-decoration: none; }
+    .div-galeria {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: rgba(30,0,30,0.7);
+  border: 2px solid #ff66cc;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 20px #ff00ff;
+}
+
+.div-galeria h2 {
+  color: #ff69b4;
+  font-family: 'Rubik Glitch', cursive;
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #00e5ff;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.galeria img {
+  width: 250px;
+  border: 3px solid #ff00ff;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #00e5ff, 0 0 30px #ff69b4 inset;
+}
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <h1>Sistemas Lineares</h1>
+  </header>
+
+  <div class="div-intro">
+    <h2>Olá, monstrinhos!</h2>
+    <p>
+      Eu sou a <b>Draculaura</b> e hoje vou ensinar vocês sobre um assunto
+      que parece de outro mundo... mas não precisa ter medo:  
+      <span class="pink">Sistemas Lineares</span>!
+    </p>
+  </div>
+
+  <div class="div-explicacao">
+    <h2>O que é um Sistema Linear?</h2>
+    <p>
+      É um conjunto de equações que trabalham juntas para encontrar os valores
+      de variáveis como <i>x</i> e <i>y</i>.
+      <br>Exemplo 2x2:
+    </p>
+    <pre>
+2x + y = 8
+x - y = 1
+    </pre>
+  </div>
+
+  <div class="div-explicacao">
+    <h2>Interpretação Geométrica</h2>
+    <p>
+       Sistemas 2x2 → retas que podem se cruzar, ser paralelas.  
+    </p>
+    <br>
+    <p>   Sistemas 3x3 → planos no espaço 3D.</p>
+  </div>
+
+  <div class="div-explicacao">
+    <h2>Classificação de Sistemas</h2>
+    <ul>
+      <li><b>SPD:</b> Possível e Determinado - uma solução única</li>
+      <li><b>SPI:</b> Possível e Indeterminado - infinitas soluções</li>
+      <li><b>SI:</b> Impossível - sem solução</li>
+    </ul>
+  </div>
+
+  <div class="div-metodo">
+    <h2>Método da Substituição</h2>
+    <p>Passo a passo para resolover:</p>
+    <ol>
+      <li>Isolar uma incógnita.</li>
+      <li>Substituir na outra equação.</li>
+      <li>Resolver com calma.</li>
+    </ol>
+    <pre>
+x = y + 1
+2(y+1) + y = 8
+3y + 2 = 8
+y = 2 → x = 3
+    </pre>
+    <p class="resultado">Solução final: x = 3 e y = 2</p>
+  </div>
+  <div class="div-metodo">
+    <h2>Método da Adição</h2>
+    <p>Somar ou subtrair equações para eliminar uma incógnita:</p>
+    <pre>
+2x + y = 8
+x - y = 1  - somando: 3x = 9 → x = 3
+Substituindo: 3 - y = 1 → y = 2
+    </pre>
+  </div>
+
+  <div class="div-metodo">
+    <h2>Método do Escalonamento </h2>
+    <p>Transformar o sistema em forma triangular:</p>
+    <pre>
+2x + y - z = 3
+x + y + z = 6
+3x - y + 2z = 4
+Escalonando e resolvendo - x=?, y=?, z=?
+    </pre>
+  </div>
+  <div class="div-explicacao">
+  <h2>Exemplo prático 3x3</h2>
+  
+
+  <div class="div-galeria">
+  <h2>Meu Caderno - Sistemas Lineares</h2>
+  <div class="galeria">
+    <figure>
+      <img src="imagens do portfolio/c1.jpg" alt="Sistema Linear">
+      <figcaption>Método da substituição</figcaption>
+    </figure>
+    <figure>
+      <img src="imagens do portfolio/c3.jpg" alt="Escalonamento">
+      <figcaption>Escalonamento passo a passo</figcaption>
+    </figure>
+    <figure>
+      <img src="imagens do portfolio/c10.jpg" alt="SPI">
+      <figcaption>Sistema SPI (infinitas soluções)</figcaption>
+    </figure>
+  </div>
+
+</div>
+<div class="div-metodo">
+  <h2>Exercício 3×3 – Método da Substituição</h2>
+  <p>Resolver o sistema:</p>
+  <pre>
+x + y − 2z = 1
+2x − 4y + z = 0
+2y − 3z = −1
+  </pre>
+
+  <h3>Passo a passo</h3>
+  <ol>
+    <li>Isolar z na terceira equação:
+      <div style="color:#ff69b4; font-weight:bold;">z = (2/3)y + 1/3</div>
+    </li>
+    <li>Substituir z em (ii):
+      <div style="color:#ff66cc; font-weight:bold;">2x − 10/3 y + 1/3 = 0</div>
+    </li>
+    <li>Substituir z em (i):
+      <div style="color:#ff66cc; font-weight:bold;">x − 1/3 y − 2/3 = 1</div>
+    </li>
+    <li>Isolar y em (i’):
+      <div style="color:#ff99cc; font-weight:bold;">y = 11/8</div>
+    </li>
+    <li>Substituir y em (ii’) e resolver para x:
+      <div style="color:#ff69b4; font-weight:bold;">x = 17/8</div>
+    </li>
+    <li>Substituir x e y em (i) e resolver para z:
+      <div style="color:#ff99cc; font-weight:bold;">z = 5/4</div>
+    </li>
+  </ol>
+
+  <p class="resultado">Solução final: x = 17/8, y = 11/8, z = 5/4</p>
+  <p style="margin-top:10px; font-size:0.9em;">
+    Fonte: <a href="https://br.neurochispas.com/algebra/sistemas-de-equacoes-3x3-exercicios-resolvidos/" target="_blank" style="color:#ff69b4;">Neurochispas - Sistemas de equações 3x3</a>
+  </p>
+</div>
+
+
+
+  <div class="div-botao">
+    <a href="Monter.html"><button>Voltar</button></a>
+  </div>
+</body>
+</html>

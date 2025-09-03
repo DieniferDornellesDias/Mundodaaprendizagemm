@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criptografia </title>
+  <link href="https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: url('imagens do portfolio/cleo.png') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      line-height: 1.6;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0,0,0,0.65);
+      z-index: -1;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      font-family: 'Philosopher', serif;
+      text-shadow: 2px 2px 10px #000;
+    }
+
+    header h1 {
+      font-size: 3.2em;
+      color: gold;
+      text-shadow: 3px 3px 15px #000;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #fceabb;
+      max-width: 700px;
+      margin: 15px auto 0;
+    }
+
+    .div-intro, .div-conteudo, .div-exemplo {
+      background: rgba(0,0,0,0.7);
+      border-radius: 20px;
+      padding: 25px 30px;
+      margin: 20px auto;
+      max-width: 900px;
+      box-shadow: 0 0 20px gold;
+      animation: fadeIn 1s ease-in;
+    }
+
+    .div-intro h2, .div-conteudo h2, .div-exemplo h2 {
+      font-family: 'Philosopher', serif;
+      color: #ffd700;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #ffd700;
+      padding-bottom: 5px;
+    }
+
+    .div-intro p, .div-conteudo p, .div-exemplo p {
+      font-size: 1.05em;
+      margin-bottom: 15px;
+    }
+
+    .destaque {
+      color: #00e6e6;
+      font-weight: bold;
+    }
+
+    .div-exemplo {
+      border-left: 5px solid gold;
+      box-shadow: 0 0 15px rgba(255,215,0,0.4);
+    }
+
+    .div-exemplo code {
+      color: #00e6e6;
+      font-weight: bold;
+      font-family: monospace;
+    }
+
+    ul { margin-left: 20px; list-style: disc; }
+    ul li { margin-bottom: 5px; }
+
+    .div-botao {
+      text-align: center;
+      margin: 30px;
+    }
+
+    .div-botao button {
+      background: gold;
+      color: #000;
+      font-size: 1.1em;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #ffd700;
+    }
+
+    .div-botao button:hover {
+      background: #ffd700;
+      box-shadow: 0 0 25px #fff;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .div-galeria {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background:black;
+  border: 2px solid #ffd700;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 20px #ffd700;
+}
+
+.div-galeria h2 {
+  color: #ffd700;
+  font-family: 'Rubik Glitch', cursive;
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #00e5ff;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.galeria img {
+  width: 250px;
+  border: 3px solid #ffd700;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #00e5ff, 0 0 30px #ff69b4 inset;
+}
+
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <h1>Criptografia </h1>
+    <p>Olá meus súditos, como a clawdeen disse se querem guardar seus segredos como verdadeiros faraós, aprendam comigo os mistérios da criptografia!</p>
+  </header>
+
+  <div class="div-intro">
+    <h2>O que é Criptografia?</h2>
+    <p>A <span class="destaque">criptografia</span> é a arte de transformar informações em códigos secretos para que apenas quem tem a chave consiga entender. Desde os faraós até a era digital, proteger mensagens sempre foi sinal de poder.</p>
+  </div>
+
+  <div class="div-conteudo">
+    <h2>Tipos de Criptografia</h2>
+    <p>
+       <b>Criptografia Simétrica:</b> usa a mesma chave para codificar e decodificar.<br>
+      <b>Criptografia Assimétrica:</b> usa um par de chaves (pública e privada).<br>
+      <b>Códigos Clássicos:</b> como a Cifra de César, que já fazia sucesso no passado.
+    </p>
+
+    <h2>Por que é importante?</h2>
+    <p>Hoje, a criptografia protege <span class="destaque">senhas, bancos, mensagens e até suas conversas secretas</span>. Sem criptografia, seu "reino" digital estaria em perigo!</p>
+  </div>
+
+  <div class="div-exemplo">
+    <h2>Exemplo Prático: Cifra de César</h2>
+    <p><b>Mensagem original:</b> CLEO</p>
+    <p><b>Chave (deslocamento):</b> +3</p>
+    <p><b>Passo a passo:</b></p>
+    <ul>
+      <li>C → F</li>
+      <li>L → O</li>
+      <li>E → H</li>
+      <li>O → R</li>
+    </ul>
+    <p><b>Resultado criptografado:</b> <code>FOHR</code></p>
+  </div>
+  <div class="div-galeria">
+    <h2>Meu Caderno </h2>
+    <div class="galeria">
+      <img src="imagens do portfolio/Mensagem.jpg" alt="Trabalho">
+    </div>
+  </div>
+  <div class="div-conteudo">
+  <h2>Criptografia com Matrizes – do jeito da Cleo!</h2>
+  <p>Eu Cleo a rainha  de Nile! vou te ensinar a mandar mensagens secretas como nos antigos faraós, mas com um toque moderno de álgebra. </p>
+  <p>Funciona assim:</p>
+  <ol>
+    <li>Cada letra vira um número (tipo um código secreto do meu diário real). Ex.: A=1, B=2, ..., espaço=29, ponto=27.</li>
+    <li>Coloque esses números em uma matriz com duas linhas – minha pirâmide secreta! </li>
+    <li>Multiplique essa matriz pela matriz codificadora <strong>A</strong> – é como selar a mensagem com magia real!</li>
+    <li>Quem recebe a mensagem precisa da matriz inversa <strong>B</strong> para decodificar – só os dignos podem abrir! </li>
+    <li>Transforme os números de volta em letras e voilà: a mensagem secreta aparece!</li>
+  </ol>
+
+  <div class="div-exemplo">
+    <h3>Exemplo da Cleo</h3>
+    <p><strong>Mensagem:</strong> HI, FARAÓ!</p>
+    <p><strong>Números:</strong> H=8, I=9, espaço=29, F=6, A=1, R=18, A=1, Ó=??? (pode usar 1 ou criar um número secreto!)</p>
+    <p><strong>Matriz codificadora A:</strong> [2 3; 1 4]</p>
+    <p><strong>Mensagem codificada:</strong> números secretos que só eu e você sabemos decifrar!</p>
+    <p>Multiplicando pelo inverso da matriz, a mensagem original aparece, como se a pirâmide revelasse seus segredos!</p>
+  </div>
+
+  <p>Então, agora você já sabe: mandar mensagens secretas é quase como ser um faraó ou uma Cleo de Nile moderna – elegante, esperta e totalmente misteriosa. </p>
+</div>
+
+
+
+  <div class="div-botao">
+     <a href="Monter.html"><button>Voltar</button></a>
+  </div>
+</body>
+</html>

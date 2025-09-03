@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrizes </title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: url('imagens do portfolio/Cla.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px 20px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            color: #ffb3cc;
+            text-shadow: 2px 2px 8px #8c1aff;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #ffe6f0;
+            margin-top: 10px;
+        }
+
+        main {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .conteudo {
+            background: rgba(50, 0, 50, 0.6);
+            border-radius: 20px;
+            border: 2px solid #bf80ff;
+            padding: 25px;
+            max-width: 900px;
+            box-shadow: 0 0 15px #9933ff;
+        }
+
+        .box {
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid #bf80ff;
+            background: rgba(120, 0, 120, 0.5);
+        }
+
+        .box h2, .box h3 {
+            color: #ffd6ff;
+        }
+
+        .box p {
+            margin-top: 10px;
+        }
+
+        .matriz pre {
+            background: rgba(255,255,255,0.1);
+            padding: 10px;
+            border-left: 5px solid #bf80ff;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+        }
+
+        ol li {
+            margin: 8px 0;
+        }
+
+        .resultado {
+            background: #bf80ff;
+            color: #fff;
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 10px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .div-botao {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .div-botao button {
+            background: #8c1aff;
+            color: #fff;
+            font-size: 1.1em;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .div-botao button:hover {
+            background: #bf80ff;
+        }
+        .div-galeria {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: rgba(30,0,30,0.7);
+  border: 2px solid #ff66cc;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 20px #ff00ff;
+}
+
+.div-galeria h2 {
+  color: #ff69b4;
+  font-family: 'Rubik Glitch', cursive;
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #00e5ff;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.galeria img {
+  width: 250px;
+  border: 3px solid #ff00ff;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #00e5ff, 0 0 30px #ff69b4 inset;
+}
+.lista-exercicios {
+    margin-top: 10px;
+    padding-left: 20px;
+    line-height: 1.8;  
+}
+
+.lista-exercicios li {
+    margin-bottom: 8px; 
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Matrizes </h1>
+    <p>Oiii, lobinhos! Hoje vamos explorar os segredos das matrizes!</p>
+</header>
+
+<main>
+    <section class="conteudo">
+
+        <div class="box">
+            <h2>Matriz Inversa </h2>
+            <p>A matriz é como um labirinto e a inversa é o mapa secreto. Se <strong>A</strong> é sua matriz, a inversa <strong>A⁻¹</strong> faz A∙A⁻¹ = I.</p>
+        </div>
+
+        <div class="box exemplo">
+            <h3>Exemplo – Ordem 2</h3>
+            <p>Matriz:</p>
+            <div class="matriz">
+                <pre>[ 4  1 ]<br>[ 3  2 ]</pre>
+            </div>
+            <p> Inversa = [ 2 -1 ]<br>                                  [ -3 4 ] </p>
+            <p class="resultado">Solução: A⁻¹ = [ 2 -1 ; -3 4 ]</p>
+        </div>
+
+        <div class="box">
+            <h2>Dicas  para resolver uma matriz de ordem 2</h2>
+            <ol>
+                <li>Calcule o determinante.</li>
+                <li>Multiplica 1/det(A) na matriz.</li>
+                <li>Troca os elementos da diagonal principal.</li>
+                <li>Muda o sinal da diagonal secundária.</li>
+            </ol>
+        </div>
+
+        <div class="box exemplo">
+            <h3>Exemplo – Ordem 3</h3>
+            <p>Matriz misteriosa:</p>
+            <div class="matriz">
+                <pre>[ 1 4 3 ]<br>[ 2 0 1 ]<br>[ 3 0 1 ]</pre>
+            </div>
+            <p>A matriz A⁻¹ = <em>uma matriz mágica</em></p>
+        </div>
+
+        <div class="box">
+            <h2>Exercícios </h2>
+            <ol>
+                <li>Calcule a inversa das matrizes abaixo (det ≠ 0!):</li>
+                <li>A = [2 3; 1 4]</li>
+                <li>B = [0 1; 1 3]</li>
+                <li>C = [1 4; 2 8]</li>
+            </ol>
+        </div>
+        <div class="box">
+    <p style="margin-bottom: 15px; font-size: 1.2em; color: #ffd6ff; text-align: center;">
+        Então lobinhos,espero que tenha conseguido resolver os exercicios
+    </p>
+
+    <h2>Respostas dos Exercícios</h2>
+    <ol>
+        <li>
+            <strong>A = [2 3; 1 4]</strong><br>
+            <em>Passo 1:</em> Determinante = 2*4 - 3*1 = 5<br>
+            <em>Passo 2:</em> Inversa = (1/5) * [4 -3; -1 2]<br>
+            <span class="resultado">Resultado: A⁻¹ = [0,8 -0,6; -0,2 0,4]</span>
+        </li>
+        <li>
+            <strong>B = [0 1; 1 3]</strong><br>
+            <em>Passo 1:</em> Determinante = 0*3 - 1*1 = -1<br>
+            <em>Passo 2:</em> Inversa = (1/-1) * [3 -1; -1 0]<br>
+            <span class="resultado">Resultado: B⁻¹ = [-3 1; 1 0]</span>
+        </li>
+        <li>
+            <strong>C = [1 4; 2 8]</strong><br>
+            <em>Passo 1:</em> Determinante = 1*8 - 4*2 = 0<br>
+             Como o determinante é 0, <strong>C não tem inversa</strong>
+        </li>
+    </ol>
+</div>
+<div class="div-galeria">
+  <h2>Meu Caderno - Matrizes</h2>
+  <div class="galeria">
+    <figure>
+      <img src="imagens do portfolio/c2.jpg" alt="Matriz Inversa 3x3">
+      <figcaption>Inversa de matriz 3x3</figcaption>
+    </figure>
+    <figure>
+      <img src="imagens do portfolio/c4.jpg" alt="Matriz 2x2 e 3x3">
+      <figcaption>Inversa de matriz 2x2 e 3x3</figcaption>
+    </figure>
+    <figure>
+      <img src="imagens do portfolio/c5.jpg" alt="Exemplo completo inversa">
+      <figcaption>Exemplo completo da inversa 3x3</figcaption>
+    </figure>
+  </div>
+</div>
+<div class="box">
+    <h2>Exercício Adicional</h2>
+    <p>(ESPCEX) O elemento da segunda linha e terceira coluna da matriz inversa da matriz</p>
+    <div class="matriz">
+        <pre>
+        | 1 0 1 |
+        | 2 1 0 |
+        | 0 1 1 |
+        </pre>
+    </div>
+    <p>é:</p>
+    <ol class="lista-exercicios">
+        <li>2/3</li>
+        <li>3/2</li>
+        <li>0</li>
+        <li>-2</li>
+        <li>-1/3</li>
+    </ol>
+    <p>Fonte: <a href="https://docente.ifrn.edu.br/julianaschivani/disciplinas/matematica-ii/matrizes/lista-de-exercicios-sobre-matrizes/view" target="_blank">Lista de Exercícios sobre Matrizes - Juliana Schivani</a></p>
+</div>
+ <div class="box exemplo">
+  <h1>Mensagens secreta...</h1>
+  <p>
+    Com matrizes dá pra fazer coisas incríveis, até mandar mensagens secretas! 
+    Quer aprender? Bom, eu preciso ir, mas tenho certeza que a monstrinha rainha do Egito pode te ajudar…  
+   Cleo você pode vir aqui?
+  </p>
+</div>
+
+
+
+        <div class="div-botao">
+            <a href="Monter.html"><button>Voltar</button></a>
+        </div>
+
+    </section>
+</main>
+
+</body>
+</html>

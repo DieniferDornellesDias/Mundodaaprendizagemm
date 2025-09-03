@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autoavaliação </title>
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1a001f, #3b0a45, #000000);
+      background-attachment: fixed;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      overflow-y: auto; /* garante rolagem */
+    }
+
+    /* Fundo com caveirinhas/estrelas caindo */
+    .falling {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .falling span {
+      position: absolute;
+      display: block;
+      font-size: 1.5em;
+      color: #ff2a8a;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-10%); opacity: 1; }
+      100% { transform: translateY(110%); opacity: 0; }
+    }
+
+    /* Container principal */
+    .container {
+      position: relative;
+      z-index: 2;
+      max-width: 650px;   /* menor largura */
+      margin: 40px auto;  /* menos margem */
+      padding: 25px;
+      border-radius: 18px;
+      border: 3px double #ff2a8a;
+      background: rgba(0, 0, 0, 0.85);
+      box-shadow: 0 0 20px #ff2a8a, 0 0 35px #00e5ff;
+      backdrop-filter: blur(5px);
+    }
+
+    h1 {
+      font-family: 'Creepster', cursive;
+      font-size: 2.8em;
+      color: #ff2a8a;
+      text-align: center;
+      text-shadow: 0 0 10px #00e5ff, 0 0 25px #ff2a8a, 0 0 40px #00e5ff;
+      margin-bottom: 15px;
+      animation: neonflicker 2s infinite alternate;
+    }
+
+    @keyframes neonflicker {
+      0% { opacity: 1; text-shadow: 0 0 20px #ff2a8a, 0 0 40px #00e5ff; }
+      50% { opacity: 0.8; text-shadow: 0 0 10px #ff2a8a; }
+      100% { opacity: 1; text-shadow: 0 0 30px #00e5ff, 0 0 60px #ff2a8a; }
+    }
+
+    .skull {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto 12px auto;
+      background: url('https://upload.wikimedia.org/wikipedia/pt/2/2b/Monster_High_skull_logo.png') no-repeat center;
+      background-size: contain;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    p {
+      font-size: 1em;
+      line-height: 1.6;
+      color: #f2f2f2;
+      text-align: justify;
+      margin-bottom: 15px;
+    }
+
+    p::first-letter {
+      font-size: 1.4em;
+      font-weight: bold;
+      color: #ff2a8a;
+    }
+
+    .decor {
+      text-align: center;
+      font-size: 1.6em;
+      color: #ff2a8a;
+      text-shadow: 0 0 10px #00e5ff, 0 0 15px #ff2a8a;
+      margin: 12px 0;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+.div-botao { text-align: center; margin: 30px; }
+    .div-botao button {
+      background:  #ff2a8a;
+      color: #fff;
+      font-size: 1.2em;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px  #ff2a8a;
+    }
+    .div-botao button:hover {
+      background:  #ff2a8a;
+      box-shadow: 0 0 25px #ff66cc;
+    }    
+  </style>
+</head>
+<body>
+  <!-- Fundo animado -->
+  <div class="falling">
+    <span style="left:10%; animation-duration:7s;">💀</span>
+    <span style="left:25%; animation-duration:9s;">✨</span>
+    <span style="left:50%; animation-duration:6s;">💜</span>
+    <span style="left:70%; animation-duration:8s;">💀</span>
+    <span style="left:90%; animation-duration:10s;">🌙</span>
+  </div>
+
+  <!-- Conteúdo principal -->
+  <div class="container">
+    <div class="skull"></div>
+    <h1>Minha Autoavaliação</h1>
+    <div class="decor">⋆⋅☆⋅⋆</div>
+    <p>
+    <p>Nesse trimestre eu me esforcei bastante, mas queria ter conseguido um desempenho melhor. Entendi o conteúdo, mas tive algumas dificuldades no caminho.</p>
+
+<p>Na prova, eu também queria ter me saído melhor, mas com tantas provas e trabalhos ficou difícil estudar o suficiente. Espero que no próximo trimestre eu consiga me organizar melhor e me esforçar ainda mais.</p>
+
+<p>Sobre o portfólio, continuo gostando muito da ideia de criá-lo. Eu aprendo mais e posso explorar minha criatividade. Espero que no próximo trimestre eu consiga criar um portfólio ainda melhor do que este.</p>
+
+     <div class="div-botao">
+    <a href="Monter.html"><button>Voltar</button></a>
+  </div>
+</body>
+</html>
